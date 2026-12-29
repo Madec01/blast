@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 132">
+<defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fffddd"/><stop offset=".18" stop-color="#fff896"/><stop offset=".55" stop-color="#ffdf32"/><stop offset=".56" stop-color="#ffc61e"/><stop offset="1" stop-color="#ff8c13"/></linearGradient>
+<path id="letters" fill-rule="evenodd" d="M22 30L58 23Q94 17 89 46Q88 56 77 63Q94 65 93 83Q92 106 64 111L24 118ZM48 44L49 58Q65 57 65 48Q65 39 48 44M49 75V92Q68 90 68 80Q68 71 49 75M99 19L127 16L125 80L154 78L150 102L97 106ZM155 101L181 14L219 14L242 101L212 100L209 86L184 86L180 100ZM190 65H206L199 34ZM310 27L298 46Q273 31 270 42C266 52 315 47 308 83Q301 117 236 96L249 73Q273 90 279 80C286 70 237 73 243 39Q248 3 310 27ZM317 23L391 35L385 61L362 55L353 118L324 112L334 51L311 48Z"/>
+<path id="star" d="M0 -16Q2 -2 14 0Q2 2 0 16Q-2 2 -14 0Q-2 -2 0 -16" fill="white"/>
+</defs>
+<g stroke-linejoin="round" transform="translate(9 0) skewX(-5)">
+<use href="#letters" transform="translate(0 6)" stroke="#251353" stroke-width="16"/>
+<use href="#letters" stroke="#382071" stroke-width="15"/>
+<use href="#letters" transform="translate(0 5)" stroke="#da4b1f" stroke-width="5"/>
+<use href="#letters" fill="url(#sun)" stroke="#fffad0" stroke-width="3"/>
+<use href="#star" x="30" y="33"/><use href="#star" x="294" y="23"/><use href="#star" x="367" y="58"/>
+</g></svg>

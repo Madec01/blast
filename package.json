@@ -1,22 +1,11 @@
 {
-  "name": "vertige",
+  "name": "blast",
   "private": true,
-  "version": "0.5.2",
   "type": "module",
-  "description": "VERTIGE - tap-blast roguelite a plateau rotatif",
+  "version": "1.0.0",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview --port 4174",
-    "test": "node --test tests/*.test.js",
-    "sim": "node tools/sim.mjs",
-    "smoke": "node tools/smoke.mjs",
-    "smoke:shot": "node tools/smoke.mjs --shot",
-    "qa:mobile": "npm run build && node tools/qa-mobile.mjs",
-    "sim:solar": "node tools/solar-sim.mjs"
-  },
-  "devDependencies": {
-    "playwright": "^1.62.1",
-    "vite": "^5.4.0"
+    "dev": "python3 -m http.server 3000",
+    "build": "node tools/build.js",
+    "test": "node --test tests/*.test.js"
   }
 }

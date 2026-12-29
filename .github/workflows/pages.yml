@@ -1,4 +1,4 @@
-name: Publier VERTIGE
+name: Publier BLAST
 
 on:
   push:
@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: vertige-pages
+  group: blast-pages
   cancel-in-progress: false
 
 jobs:
